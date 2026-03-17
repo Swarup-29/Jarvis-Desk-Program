@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+moderngl
+numpy
+pygame
+PyGLM
